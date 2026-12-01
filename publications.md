@@ -61,13 +61,13 @@ The author names are in alphabetical order unless marked with *.
  1. Lattices with Large Kissing Number from Local Density
 ##### [Huck Bennett][huck-bennett], Minki Hhan, Zihan Li, [Noah Stephens-Davidowitz][noah-stephens-davidowitz] <br> [arxiv](https://arxiv.org/abs/2610.14380), 2026
  2. Trapdoored Clifford Operators and Applications
-##### Minki Hhan, [Hojune Lee][hojune-lee] <br> [arxiv](https://arxiv.org/abs/2610.01848), 2026
+##### Minki Hhan, [Hojune Lee][hojune-lee] <br> [arxiv](https://arxiv.org/abs/2610.01848), 2026 <br> QIP 2027
  3. Need for Coherent Access in Constructing Quantum Cryptography
 ##### Minki Hhan, [Changhun Oh][changhun-oh], [Vaughn Sohn][vaughn-sohn] <br> [arxiv](https://arxiv.org/abs/2609.40301), 2026
  4. Quantum Security of XOR of Permutations via Fourier Analysis
 ##### [Wonseok Choi][wonseok-choi], Minki Hhan, Junyoung Jang <br> [eprint](https://eprint.iacr.org/2026/2241), [arxiv](https://arxiv.org/abs/2609.34413), 2026
  5. An Operator-Norm Approach to Security with Quantum Advice
-##### Minki Hhan, Sunghyuk Jo, [Qipeng Liu][qipeng-liu] <br> [eprint](https://eprint.iacr.org/2026/2244), [arxiv](https://arxiv.org/abs/2609.37467), 2026
+##### Minki Hhan, Sunghyuk Jo, [Qipeng Liu][qipeng-liu] <br> [eprint](https://eprint.iacr.org/2026/2244), [arxiv](https://arxiv.org/abs/2609.37467), 2026 <br> QIP 2027
  11. Derivatives of Quantum Randomness: Separating Pseudorandom Unitaries from Pseudorandom (Function-like) States
 ##### Minki Hhan <br> [eprint](https://eprint.iacr.org/2026/2002), [arxiv](https://arxiv.org/abs/2609.14626), 2026
  11. Finding a Shortest Vector and More in 2^(n/2+o(n)) Time using -ary Coset Difference Tree
